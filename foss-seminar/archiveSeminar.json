@@ -1,5 +1,13 @@
 [
     {
+        "DATE": "02/12/2026",
+        "SPEAKER": "Anton Vasiljevs",
+        "LINK": "https://profiles.sussex.ac.uk/p550964-anton-vasiljevs",
+        "AFFILIATION": "University of Sussex",
+        "TITLE": "Introduction to stabiliser codes",
+        "ABSTRACT": "Applications of quantum computing have the potential to tackle the world's most challenging tasks. However, the fragile nature of qubits (quantum bits) makes them susceptible to quantum noise coming from environmental interferences, imprecisions in control systems, and other sources, rendering any large-scale computation of interest practically impossible to perform. Quantum error-correction codes have emerged as a solution to this problem by encoding logical quantum information across multiple physical qubits to detect and correct errors without disturbing the underlying quantum state. In this talk, we introduce Gottesman's stabiliser formalism - the foundation of modern quantum error-correction codes. Building on classical parity checks, we will show how commuting Pauli operators define code spaces as subspaces of a multi-qubit Hilbert space, how to perform logical operations on protected qubits, and how to decode extracted error syndromes."
+    }, 
+    {
         "DATE": "25/11/2026",
         "SPEAKER": "Guy McCusker",
         "LINK": "https://gam23atbathdotac.uk/",
