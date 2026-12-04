@@ -1,5 +1,13 @@
 [
     {
+        "DATE": "09/12/2026",
+        "SPEAKER": "Vincent Somella",
+        "LINK": "https://profiles.sussex.ac.uk/p550964-anton-vasiljevs",
+        "AFFILIATION": "University of Sussex",
+        "TITLE": "Introduction to stabiliser codes",
+        "ABSTRACT": "Monoidal categories are a categorification of monoids, categories with an operation allowing one to combine objects or morphisms. Applications directly relevant to us are for instance being a suitable set up to (with more structure) model linear logic, or being a foundation for string diagrams.<br>However their definition, and the associated coherence theorem, can be hard to remember precisely and can seem to come out of nowhere. In the nLab's words*, only the 'advanced wizards' with their 'magic wands' can formulate this sort of definitions. In this talk I will try to demystify it using rewriting. In some level of details, I will show a rewriting proof of the theorem, hopefully clarifying how one could come up with the coherence diagrams (the magical part of the definition). Along with it I'll sketch two other approaches, one more geometric and one more categorical, to compare different points of view. <br><br><a href='https://ncatlab.org/nlab/revision/monoidal+category#where_the_definition_comes_from/174'>* ncatlab.org/nlab/revision/monoidal+category#where_the_definition_comes_from/174</a>"
+    },    
+    {
         "DATE": "02/12/2026",
         "SPEAKER": "Anton Vasiljevs",
         "LINK": "https://profiles.sussex.ac.uk/p550964-anton-vasiljevs",
